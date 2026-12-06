@@ -9,7 +9,7 @@ SỔ NÔNG — Ứng dụng cân và ghi nhận nông sản đa sản phẩm cho
 ## Trạng thái
 - SN-001: khởi tạo hồ sơ dự án; chưa có runtime.
 - Owner đã duyệt gói bàn giao VT-01-R2 làm nền tảng Golden Harvest; token và asset production còn cần hoàn thiện.
-- Hosting Firebase riêng đang được Owner chuẩn bị; chưa xác nhận project ID, URL hoặc deploy.
+- Owner đã tạo Firebase Project riêng: `so-nong` (tên hiển thị `so-nong-dudu`). Địa chỉ Hosting mặc định dự kiến `https://so-nong.web.app`; chưa xác minh Hosting, billing hoặc deploy.
 - Engineering, triển khai và phát hành cần lệnh riêng.
 
 ## Tài liệu

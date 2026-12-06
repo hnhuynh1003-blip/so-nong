@@ -3,7 +3,7 @@
 ## Môi trường
 - Repository duy nhất cho sản phẩm mới: hnhuynh1003-blip/so-nong.
 - Sổ Nông Dân/Cân Lúa (so-nong-dan): không truy cập dữ liệu, không sửa source, ref, hosting, service worker hoặc cấu hình. Không nhập/migrate dữ liệu cũ nếu chưa được Owner cấp quyền riêng.
-- Owner đang tạo Firebase Project riêng. Hosting origin HTTPS mới phải khác origin app cũ. Project ID/URL chưa xác minh; không dùng project cũ.
+- Firebase Project ID do Owner cung cấp qua ảnh Project settings ngày 2026-12-06: `so-nong` (tên hiển thị `so-nong-dudu`). Hosting origin dự kiến `https://so-nong.web.app`; phải kiểm tra đúng project/site, billing và quyền trước khi cấu hình hoặc deploy theo lệnh riêng. Không dùng project cũ. Chưa xác minh Hosting hoạt động.
 - Namespace IndexedDB, cache, service worker, backup format và app identity độc lập; tên sonong-local-v1 mới là đề xuất, chưa là hợp đồng lưu trữ. Không dùng thao tác clear storage chung.
 - Ưu tiên local-first/offline. Chưa cấp phép Firestore, Auth, đồng bộ cloud, dịch vụ tính phí hay thay đổi billing; Firebase Hosting là định hướng, không mặc định bật database.
 - Stack và định danh chưa khóa. Trình chứng minh cô lập dữ liệu trước triển khai.
