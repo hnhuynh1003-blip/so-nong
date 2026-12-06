@@ -1,0 +1,32 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+.firebase/
+firebase-debug*.log
+# Generated output
+node_modules/
+dist/
+build/
+coverage/
+*.log
+# Private local data and design handoff
+private/
+local-data/
+backups/
+exports/
+design-originals/
+*Handoff*.zip
+*.sqlite
+*.sqlite3
+*.db
+# Editor and OS
+.DS_Store
+Thumbs.db
