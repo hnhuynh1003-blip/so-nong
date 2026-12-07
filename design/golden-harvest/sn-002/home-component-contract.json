@@ -1,0 +1,215 @@
+{
+  "version": "SN-002 owner-approved Home visual contract",
+  "status": "DESIGN_FREEZE_OWNER_APPROVED",
+  "scope": "UI presentation only; no DB/API/storage/financial/runtime contract",
+  "order": [
+    "BrandHeader",
+    "WelcomeAndStatus",
+    "ActiveWeighingSessionCard",
+    "ActionNavigationGrid",
+    "ProductNavigationGrid",
+    "LandscapeFooter"
+  ],
+  "brand": {
+    "name": "SỔ NÔNG",
+    "message": "Được mùa, được giá",
+    "slogan": "Năm bội thu, nhà sung túc.",
+    "internalDesignSystem": "Golden Harvest",
+    "developer": "DUDU Studio",
+    "visibleDeveloperLocation": "Settings/About",
+    "hero": "GH-03"
+  },
+  "components": {
+    "BrandHeader": [
+      "SimpleBrandMark",
+      "BrandWordmark",
+      "BrandMessage",
+      "BrandSlogan",
+      "HeroImage",
+      "SettingsShortcut"
+    ],
+    "WelcomeAndStatus": [
+      "WelcomeName",
+      "SaveStatus",
+      "ConnectivityStatus"
+    ],
+    "ActiveWeighingSessionCard": {
+      "onePerimeter": true,
+      "upper": "ActiveSession with exact-session Resume",
+      "lower": "DynamicWeightSummary of matching active session and revision",
+      "counters": "retained in data and session detail; compact Home weight only",
+      "none": "compact empty, no numeric invention or fake resume",
+      "multiple": "explicit selection/recovery",
+      "invalid": "explicit missing, stale, invalid or mismatch state"
+    },
+    "ActionNavigationGrid": {
+      "columnsNormal": 3,
+      "columnsNarrowOrLargeText": 1,
+      "items": [
+        {
+          "id": "income",
+          "label": "Thu vào",
+          "assetKey": "GH-14",
+          "destination": "income",
+          "fallback": "assets/fallback/income.svg"
+        },
+        {
+          "id": "expense",
+          "label": "Chi ra",
+          "assetKey": "GH-15",
+          "destination": "expense",
+          "fallback": "assets/fallback/expense.svg"
+        },
+        {
+          "id": "summary",
+          "label": "Tổng kết",
+          "assetKey": "GH-16",
+          "destination": "summary",
+          "fallback": "assets/fallback/summary.svg"
+        }
+      ],
+      "availability": "deferred until actual routes authorized and implemented"
+    },
+    "ProductNavigationGrid": {
+      "columnsNormal": 2,
+      "columnsNarrowOrLargeText": 1,
+      "items": [
+        {
+          "id": "rice",
+          "label": "Lúa",
+          "assetKey": "GH-04",
+          "destination": "rice"
+        },
+        {
+          "id": "shrimp",
+          "label": "Tôm",
+          "assetKey": "GH-05",
+          "destination": "shrimp"
+        },
+        {
+          "id": "fish",
+          "label": "Cá",
+          "assetKey": "GH-06",
+          "destination": "fish"
+        },
+        {
+          "id": "crab",
+          "label": "Cua",
+          "assetKey": "GH-07",
+          "destination": "crab"
+        },
+        {
+          "id": "produce",
+          "label": "Nông sản",
+          "assetKey": "GH-08",
+          "destination": "produce"
+        },
+        {
+          "id": "custom",
+          "label": "Hàng khác",
+          "assetKey": "GH-09",
+          "destination": "custom"
+        }
+      ]
+    },
+    "LandscapeFooter": {
+      "assetKey": "GH-11",
+      "decorative": true
+    }
+  },
+  "props": {
+    "readState": [
+      "loading",
+      "ready",
+      "error",
+      "permissionBlocked"
+    ],
+    "profile": {
+      "displayName": "string|null"
+    },
+    "storage": {
+      "status": [
+        "unknown",
+        "idle",
+        "unsaved",
+        "saving",
+        "saved",
+        "error",
+        "conflict"
+      ],
+      "durableRevision": "opaque token|null",
+      "visibleRevision": "opaque token|null",
+      "lastConfirmedAt": "string|null",
+      "errorMessage": "string|null"
+    },
+    "connectivity": {
+      "status": [
+        "online",
+        "offline",
+        "unknown"
+      ]
+    },
+    "activeSession": {
+      "kind": [
+        "none",
+        "one",
+        "multiple",
+        "unavailable"
+      ],
+      "selected": "null|{id,productId,productName,dateLabel,locationLabel,lastDurableSave,revisionToken}",
+      "count": "known integer|null"
+    },
+    "summary": {
+      "state": [
+        "loading",
+        "known",
+        "unknown",
+        "invalid",
+        "stale"
+      ],
+      "sessionId": "opaque id",
+      "revisionToken": "opaque token",
+      "netWeightDisplay": "formatted string|null",
+      "unit": "approved unit label|null",
+      "counters": "array of applicable known/unknown labelled display values; no conversion or arithmetic"
+    },
+    "destinations": "id,label,assetKey,target,availability (available/deferred/unavailable)",
+    "photoState": [
+      "ready",
+      "loading",
+      "missing",
+      "error"
+    ]
+  },
+  "events": [
+    "openSettings",
+    "resumeSession(id,productId,revisionToken)",
+    "openProduct(id)",
+    "retryRead",
+    "viewUnfinishedSessions",
+    "openHome",
+    "recoverDraft",
+    "openAction(id)"
+  ],
+  "rules": [
+    "Save requires durable confirmation of same visible revision; connectivity not proof.",
+    "Summary must match exact session and revision; unknown is not zero.",
+    "No automatic selection/new session on failure; leaving Home/route does not implicitly finish session.",
+    "Single target per action/product; icons and chevrons decorative; actual live labels.",
+    "No bottom navigation, weighing hub, utility row or standalone debt tile.",
+    "No financial totals or postings on Home; module calculations and storage need separate contracts.",
+    "Settings: backup/restore/About/general settings; tools/history inside modules.",
+    "All action cards precede products; no clipping; 48px targets; natural scroll.",
+    "Independent media; keep bytes and separate crop/overlay. Public archive contains asset metadata only.",
+    "Static specimen controls are not operational. No SN-003 authorization."
+  ],
+  "mediaStatus": {
+    "GH14": "preserved independent receive image",
+    "GH15": "independent generated photo-style winged fictional notes without denominations",
+    "GH16": "original procedural 3D still-life render, not a photograph",
+    "fallbacks": "historical SVG alternatives for missing/error only",
+    "publicRights": "not separately confirmed; all art held private",
+    "GH09": "carton discrepancy retained; explicit waiver/replacement tracked"
+  },
+  "sourceContractSha256": "d8301ba46d244ad9a96571f24dc0bb470f01f8d271d6ced4abfac6c8a6ecd3a3"
+}

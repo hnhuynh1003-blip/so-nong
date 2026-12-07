@@ -1,0 +1,264 @@
+{
+  "version": "SN-002 owner-approved reference 2026-12-07",
+  "scope": "Design-only consolidated RC1 palette + actual R2 Functional Card media specimen overrides; not application API",
+  "units": "CSS px, root 16px; text rem; not inferred from Art screenshot",
+  "palette": {
+    "forest950": "#10251B",
+    "forest800": "#23432A",
+    "charcoal": "#242421",
+    "gold500": "#D6A33D",
+    "gold200": "#F2CE74",
+    "cream50": "#FFF8EA",
+    "cream100": "#F3E6CD",
+    "ink": "#29251E",
+    "muted": "#6B6254",
+    "success": "#286B35",
+    "warning": "#A85A15",
+    "error": "#AE3030",
+    "borderWarm": "#E2D2B7",
+    "warningInk": "#8A470E",
+    "warningSurface": "#FFF0D4",
+    "errorSurface": "#FCE8E4",
+    "successSurface": "#E7F2E3",
+    "focusLight": "#174568",
+    "focusDark": "#F2CE74"
+  },
+  "categories": {
+    "rice": "#626021",
+    "shrimp": "#15515A",
+    "fish": "#174568",
+    "crab": "#873F26",
+    "produce": "#42642B",
+    "custom": "#79512E"
+  },
+  "actionColors": {
+    "income": {
+      "base": "#183E29",
+      "mid": "#286B35",
+      "accent": "#DCC47E",
+      "labelBacking": "16,37,27"
+    },
+    "expense": {
+      "base": "#573318",
+      "mid": "#A85A15",
+      "accent": "#ECC078",
+      "labelBacking": "59,29,11"
+    },
+    "summary": {
+      "base": "#293F22",
+      "mid": "#626021",
+      "accent": "#E1D6A7",
+      "labelBacking": "29,42,15"
+    }
+  },
+  "spacePx": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "typography": {
+    "family": "system-ui, -apple-system, Segoe UI, sans-serif",
+    "baseRoles": {
+      "brand": [
+        1.75,
+        800,
+        1.4
+      ],
+      "greeting": [
+        1.25,
+        700,
+        1.35
+      ],
+      "pageTitle": [
+        1.5,
+        700,
+        1.4
+      ],
+      "product": [
+        1.3125,
+        700,
+        1.3
+      ],
+      "weight": [
+        2.25,
+        800,
+        1.4
+      ],
+      "unit": [
+        1.125,
+        700,
+        1.4
+      ],
+      "body": [
+        1,
+        400,
+        1.45
+      ],
+      "button": [
+        1,
+        700,
+        1.45
+      ],
+      "caption": [
+        0.875,
+        500,
+        1.4
+      ],
+      "counter": [
+        1.0625,
+        700,
+        1.4
+      ]
+    },
+    "roleTuple": "[rem, weight, line-height]",
+    "homeOverrides": {
+      "wordmark": [
+        1.65,
+        800,
+        1.26
+      ],
+      "message": [
+        0.9,
+        750,
+        1.45
+      ],
+      "slogan": [
+        0.8,
+        400,
+        1.45
+      ],
+      "greeting": [
+        1,
+        750,
+        1.45
+      ],
+      "sessionTitle": [
+        1,
+        750,
+        1.35
+      ],
+      "sessionMeta": [
+        0.8125,
+        500,
+        1.45
+      ],
+      "actionLabel": [
+        1,
+        780,
+        1.4
+      ],
+      "productLabel": [
+        1.0625,
+        760,
+        1.4
+      ],
+      "netWeight": [
+        2.25,
+        850,
+        1.25
+      ],
+      "unit": [
+        1.0625,
+        700,
+        1.4
+      ]
+    },
+    "weightColor": "#174B2C",
+    "numeric": "tabular-nums",
+    "largeTextScale": 1.5
+  },
+  "layout": {
+    "maxReadingWidthPx": 480,
+    "normalViewports": [
+      [
+        360,
+        800
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        430,
+        932
+      ]
+    ],
+    "narrow": [
+      320,
+      700
+    ],
+    "oneColumnAtMostPx": 340,
+    "horizontalPaddingPx": 10,
+    "gridGapPx": 8,
+    "actionColumns": 3,
+    "productColumns": 2,
+    "actionMinHeightPx": 116,
+    "actionNarrowMinHeightPx": 126,
+    "actionLargeTextMinHeightPx": 134,
+    "productMinHeightPx": 96,
+    "productNarrowMinHeightPx": 130,
+    "productLargeTextMinHeightPx": 144,
+    "minTouchPx": 48,
+    "frequentControlRecommendedPx": [
+      52,
+      64
+    ],
+    "heroMinHeightPx": 117,
+    "brandMarkPx": 48,
+    "weightSymbolPx": 44,
+    "footerMinHeightPx": 101,
+    "scroll": "document vertical, natural height, no fixed bottom nav"
+  },
+  "frame": {
+    "edge": "#BC9349",
+    "borderPx": 1.5,
+    "highlight": "#F9E5B099",
+    "insetHighlightPx": 1,
+    "deep": "#79512E",
+    "cardRadiusPx": 14,
+    "sessionRadiusPx": 15,
+    "resumeRadiusPx": 10,
+    "restingShadow": "0 2px 0 #9C7B46,0 4px 7px #4B371D23",
+    "pressedShadow": "inset 0 2px 4px #10251b55,0 1px 0 #9C7B46",
+    "pressedEdge": "#8B6017",
+    "sessionUpperGradient": [
+      "#1B5132",
+      "#1F542F",
+      "#19442B"
+    ],
+    "sessionLowerGradient": [
+      "#FFF0D0",
+      "#FFFDF6",
+      "#FFF8EA"
+    ],
+    "resumeGradient": [
+      "#FCE5A1",
+      "#F2CE74"
+    ],
+    "arrow": {
+      "background": "#FFF3D2",
+      "border": "#E4CB93",
+      "foreground": "#174B2C",
+      "sizePx": 23
+    },
+    "focus": {
+      "onCream": "#174568",
+      "onDark": "#F2CE74",
+      "outlinePx": 3,
+      "offsetPx": 2,
+      "backingPx": 7
+    },
+    "actionIconPx": 22,
+    "productIconPx": 23,
+    "actionArtHeightPercent": 78
+  },
+  "contrastTargets": {
+    "text": 4.5,
+    "meaningfulIconAndFocus": 3
+  },
+  "motion": "No required animation; support reduced motion",
+  "note": "Global RC1 roles remain foundation; Home overrides take precedence for approved specimen. Other functions must be designed/reviewed separately; do not apply Home density mechanically to entry forms."
+}
